@@ -18,34 +18,31 @@ The purpose of this project is to help developers understand how dynamic content
 ## Prerequisites
 
 * [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Getting Started
+## How to run the project
 
-### Clone the repository
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/blazor-accordion-dynamic-content.git
-cd DynamicContentSample
-```
+* Checkout this project to a location in your disk.
+* Open the project (`DynamicContentSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-### Run with Visual Studio
+**Visual Studio Code**:
 
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
-# Restore dependencies
+cd blazor-accordion-dynamic-content
 dotnet restore
-
-# Run the project
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## References
 
